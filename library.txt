@@ -1,0 +1,3 @@
+BookID,Title,Author,TotalCopies,AvailableCopies
+102,Asd sdasovich,asd,5,5
+103,Net da,asd,5,5
